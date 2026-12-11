@@ -14,6 +14,7 @@ This project is a Game Boy-inspired mp3 player with the ability to read NFC tags
 - buttons: inputs to control device
 - switch: connect and disconnect the battery 
 - perf board: holds and connects components
+- wired headphones/earbuds: used to listen to music from DAC (no speaker implemented in device)
 
 This was built with PlatformIO in VS Code using Arduino framework. The layout for the SD Card is FAT32, each folder in the root is a playlist and holds .mp3 files.
 
