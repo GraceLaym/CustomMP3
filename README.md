@@ -71,10 +71,11 @@ Images:
 ![Top View](images/topView.png)
 ![Side View](images/sideView.png)
 ![Overall View](images/completedProject.png)
+![Device On](images/deviceOn.png)
 
 
 AI use policy:
-I used gemini Hydrogen for the majority of the project, and some Claude near the end. I used them to:
+I used Gemini Hydrogen for the majority of the project, and some Claude near the end. I used them to:
 - research parts that worked together well for my project
 - find libraries to use parts effectively
 - generate code to individually test if each part is working
