@@ -2,8 +2,8 @@ Game Boy-Inspired NFC MP3 Player (ESP32-S3)
 
 Overview:
 This project is a Gameboy-inspired mp3 player with the ability to read NFC tags to trigger premade playlists. Its parts consist of:
-- ESP32-S3: Microcontroller, runs all logic, holds NVS for flash, 
-- <get dac model>: Audio Output, decodes digital PCM audio to analog output. Comes with a headphone jack
+- ESP32-S3 N16R8: Microcontroller, runs all logic, holds NVS for flash, 
+- Adafruit PCM510x I2S DAC: Audio Output, decodes digital PCM audio to analog output. Comes with a headphone jack
 - Adafruit PowerBoost 1000C: ESP32 power source (interfaces with battery)
 - Rechargeable 3.3V LiPo Battery: Power supply for the Power Boost 1000C
 - Adafruit MicroSD card breakout board+: Interfaces with microSD card so ESP32-S3 can read and output the mp3 files
@@ -60,13 +60,18 @@ Future Additions:
 - add setting to turn automatic looping of a playlist on or off
 - add a simple AI that can read the songs on the device and create a playlist according to a prompt from the user
 
-
-image of project
-
-
 Circuit Diagram:
--any connections or lack of connections that aren’t obvious should be briefly
-explained as well
+![Circuit Diagram](images/circuitDiagram.png)
+
+Images:
+![Lower Level Basic Layout](images/lowerLayout.png)
+![Upper Level Basic Layout](images/upperLayout.png)
+![Basic Wired Prototype](images/fullWiring.png)
+![Basic Prototype](images/basicPrototype.png)
+![Top View](images/topView.png)
+![Side View](images/sideView.png)
+![Overall View](images/completedProject.png)
+
 
 AI use policy:
 I used gemini Hydrogen for the majority of the project, and some Claude near the end. I used them to:
